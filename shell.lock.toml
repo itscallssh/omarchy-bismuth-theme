@@ -1,0 +1,12 @@
+# Bismuth: a gunmetal card whose border is the oxide spectrum.
+background       = "#110f15"
+background-alpha = 0.82
+text             = "#efe9f2"
+placeholder      = "#8a8197"
+text-error       = "#ff6f8e"
+border           = "rgba(3a3346ff) rgba(6f6680ff) 45deg"
+border-active    = "rgba(ecc56cff) rgba(ff7fa8ff) rgba(c38cffff) rgba(7299ffff) rgba(62cfe0ff) rgba(ecc56cff) 45deg"
+border-error     = "#ff6f8e"
+border-alpha     = 1.0
+selection        = "#e38bd6"
+selection-alpha  = 0.45
