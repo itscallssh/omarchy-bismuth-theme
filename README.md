@@ -66,3 +66,7 @@ border stands still.
   turning. If you want it still on a laptop, turn animations off.
 - Needs Hyprland 0.57 or newer for the inner sheen (`decoration.glow`) and the
   turning halo.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
