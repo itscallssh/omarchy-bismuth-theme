@@ -8,6 +8,8 @@ peacock as it thickens. The Omarchy mark is already a stepped square with an
 open window in the middle, so Bismuth nests the mark inside its own window,
 turns it a quarter each step, and lets the oxide colour every surface.
 
+![Bismuth on Omarchy](preview.png)
+
 ![Aurora](backgrounds/1-aurora.jpg)
 
 | Horizon | Oxide Line |
