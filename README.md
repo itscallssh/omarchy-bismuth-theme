@@ -10,13 +10,11 @@ turns it a quarter each step, and lets the oxide colour every surface.
 
 ![Bismuth on Omarchy](preview.png)
 
-![Aurora](backgrounds/1-aurora.jpg)
+![Hopper](images/hopper.webp)
 
-| Horizon | Oxide Line |
+| Oxide Line | Slab |
 | --- | --- |
-| ![Horizon](backgrounds/2-horizon.jpg) | ![Oxide Line](backgrounds/3-oxide-line.jpg) |
-| **Hopper** | **Slab** |
-| ![Hopper](backgrounds/4-hopper.jpg) | ![Slab](backgrounds/5-slab.jpg) |
+| ![Oxide Line](images/oxide-line.webp) | ![Slab](images/slab.webp) |
 
 ## What you get
 
